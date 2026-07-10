@@ -1,0 +1,14 @@
+__pycache__
+*.pyc
+*.pyo
+venv
+.env
+.git
+.gitignore
+nft_bot.log
+nft_gifts.db
+*.db
+*.db.backup
+.gigacode
+README.md
+aportalsmp copy
