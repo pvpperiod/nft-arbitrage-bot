@@ -14,3 +14,15 @@ pyrogram>=2.0.0
 tgcrypto>=1.2.0
 pyaes>=1.6.0
 pysocks>=1.7.0
+pyrogram==2.0.106
+tgcrypto
+rlottie-python
+scikit-learn
+colormath
+colorspacious
+curl-cffi
+aiogram
+numpy
+pandas
+aiohttp
+requests
